@@ -21,7 +21,7 @@ await expect.soft(uNamenew).toBeDisabled();
 
 console.log("Performed the soft assertion");
 
-await uName.fill("GogulNath");
+await uName.fill("Playwright Learning");
 
 console.log("filled the name");
 
