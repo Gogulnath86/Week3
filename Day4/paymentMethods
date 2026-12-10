@@ -1,0 +1,24 @@
+type supportedPayment ="UPI"|"CreditCard"|"PayPal"
+
+function selectPayment(payment:supportedPayment)
+{
+    if(payment === "UPI")
+    {
+        console.log("The payment is UPI");
+    }
+    else if(payment === "CreditCard")
+    {
+        console.log("The payment is Credit Card");
+    }
+    else if(payment === "PayPal")
+    {
+        console.log("The payment is Paypal");
+    }
+    else
+    {
+        console.log("It is not a valid payment");
+    }
+}
+
+selectPayment("UPI");
+
